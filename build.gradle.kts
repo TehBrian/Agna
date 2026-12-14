@@ -3,5 +3,5 @@ plugins {
 }
 
 group = "dev.tehbrian"
-version = "1.2.5"
+version = "1.2.6-SNAPSHOT"
 description = "An assortment of personal utilities for developing Minecraft server plugins."
