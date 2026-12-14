@@ -16,8 +16,8 @@ repositories {
 dependencies {
 	compileOnly("org.jspecify:jspecify:1.0.1")
 
-	compileOnly("io.papermc.paper:paper-api:26.3.build.+")
-	testRuntimeOnly("io.papermc.paper:paper-api:26.3.build.+")
+	compileOnly("io.papermc.paper:paper-api:26.4.build.+")
+	testRuntimeOnly("io.papermc.paper:paper-api:26.4.build.+")
 }
 
 indra {
